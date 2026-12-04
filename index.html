@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Devjeet Mahto — Data Analyst portfolio showcasing Python, SQL, Power BI, Excel, and AI projects.">
+<title>Devjeet Mahto | Data Analyst Portfolio</title>
+<style>
+:root{--navy:#071a33;--navy2:#0d2b50;--blue:#2563eb;--cyan:#67e8f9;--ink:#15243a;--muted:#64748b;--paper:#f5f8fc;--white:#fff;--line:#e3eaf3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,26,51,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid #ffffff18}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.4px;font-size:1.1rem}.brand span{color:var(--cyan)}
+.navlinks{display:flex;gap:25px;align-items:center;font-size:.92rem;color:#dbeafe}.navlinks a:hover{color:var(--cyan)}.nav-cta{padding:9px 16px;border:1px solid #67e8f9;border-radius:9px}
+.menu{display:none;background:none;border:1px solid #ffffff55;color:#fff;border-radius:8px;padding:7px 11px;font-size:1.2rem}
+.hero{background:radial-gradient(circle at 80% 20%,#1d4d7c 0,transparent 30%),linear-gradient(125deg,var(--navy),#102f54 70%,#16436a);color:#fff;padding:92px 0 100px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}.eyebrow{color:var(--cyan);font-size:.82rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.07;margin:14px 0 18px;letter-spacing:-2px}.hero h1 span{color:var(--cyan)}.hero p{color:#d5e4f4;max-width:650px;font-size:1.1rem}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:750;transition:.2s}.btn-primary{background:var(--cyan);color:#08213d}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 25px #67e8f933}.btn-outline{border:1px solid #ffffff66;color:#fff}.btn-outline:hover{background:#ffffff12}
+.profile-card{border:1px solid #ffffff2b;background:#ffffff0d;border-radius:24px;padding:28px;box-shadow:0 25px 70px #0003;transform:rotate(2deg)}.avatar{width:88px;height:88px;border-radius:22px;background:linear-gradient(135deg,#67e8f9,#2563eb);display:grid;place-items:center;color:#071a33;font-size:2rem;font-weight:900;margin-bottom:22px}.profile-card h3{margin:0;font-size:1.3rem}.profile-card p{font-size:.92rem;margin:5px 0 18px}.statrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:#ffffff12;border-radius:12px;padding:13px}.stat b{display:block;font-size:1.15rem;color:var(--cyan)}.stat small{color:#d5e4f4}
+section{padding:78px 0}.section-head{margin-bottom:32px}.kicker{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,2.7rem);line-height:1.15;margin:7px 0 10px;color:var(--navy)}.section-head p{color:var(--muted);max-width:680px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.about-copy{font-size:1.03rem;color:#42536a}.info-box{background:#fff;border:1px solid var(--line);padding:24px;border-radius:18px}.info-box h3{margin-top:0;color:var(--navy)}.info-line{display:flex;justify-content:space-between;gap:15px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.94rem}.info-line:last-child{border:0}.info-line span{color:var(--muted)}
+.skills{background:#fff}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card{border:1px solid var(--line);border-radius:16px;padding:21px;background:#fff}.skill-card .icon{width:42px;height:42px;border-radius:12px;background:#eaf2ff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:1.1rem}.skill-card h3{margin:13px 0 7px;color:var(--navy)}.skill-card p{margin:0;color:var(--muted);font-size:.93rem}
+.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.tag{background:#eef4fc;color:#28476d;border:1px solid #dce8f7;padding:5px 9px;border-radius:7px;font-size:.78rem;font-weight:650}
+.projects{background:var(--paper)}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:19px}.project{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;min-height:250px;box-shadow:0 8px 28px #102f5408}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.project-type{font-size:.75rem;text-transform:uppercase;letter-spacing:1px;color:var(--blue);font-weight:800}.project h3{color:var(--navy);font-size:1.22rem;margin:12px 0 8px}.project p{color:var(--muted);font-size:.93rem;margin:0}.project .taglist{margin-top:auto;padding-top:17px}
+.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.panel h3{margin:0 0 5px;color:var(--navy)}.panel .sub{color:var(--blue);font-weight:700;font-size:.9rem}.panel p,.panel li{color:var(--muted);font-size:.93rem}.panel ul{padding-left:19px;margin-bottom:0}
+.contact{background:linear-gradient(125deg,var(--navy),#123b65);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d5e4f4}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.contact-card{border:1px solid #ffffff2a;background:#ffffff0d;border-radius:17px;padding:22px}.contact-card p{color:#d5e4f4;margin:8px 0}.contact-card a{color:var(--cyan);font-weight:700}.contact-note{color:#d5e4f4;font-size:.9rem}
+footer{background:#041225;color:#a9bad0;padding:22px 0;font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.hero{padding:68px 0}.hero-grid,.about-grid,.contact-grid,.experience-grid{grid-template-columns:1fr}.profile-card{max-width:430px;transform:none}.skill-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:18px 5%;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}}
+@media(max-width:520px){section{padding:58px 0}.skill-grid,.project-grid{grid-template-columns:1fr}h1{letter-spacing:-1px}.hero p{font-size:1rem}}
+
+/* Motion + profile photo enhancements */
+.hero-grid{position:relative}
+.profile-card{transform:translateY(0);animation:floatCard 6s ease-in-out infinite}
+.profile-photo{width:100%;height:245px;object-fit:cover;object-position:center 24%;border-radius:16px;margin-bottom:18px;border:1px solid #ffffff35}
+@keyframes floatCard{0%,100%{transform:translateY(0) rotate(1deg)}50%{transform:translateY(-10px) rotate(-1deg)}}
+.hero .eyebrow{animation:fadeUp .7s ease both}
+.hero h1{animation:fadeUp .85s .08s ease both}
+.hero>div>div>p{animation:fadeUp .9s .16s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.project{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.project:hover{transform:translateY(-7px);box-shadow:0 18px 40px #102f5418;border-color:#b9d2f4}
+.btn{position:relative;overflow:hidden}
+.btn:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#ffffff55 48%,transparent 70%);transform:translateX(-130%);transition:transform .65s}
+.btn:hover:after{transform:translateX(130%)}
+.project-actions{display:flex;gap:10px;flex-wrap:wrap;padding-top:16px}
+.project-link{display:inline-flex;align-items:center;gap:6px;color:var(--blue);font-weight:750;font-size:.86rem;border:1px solid #d7e5f8;border-radius:8px;padding:7px 11px;background:#f7faff}
+.project-link:hover{background:#eaf2ff}
+.pulse-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-right:8px;box-shadow:0 0 0 0 #34d39988;animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px #34d39900}100%{box-shadow:0 0 0 0 #34d39900}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+
+/* Fresh visual identity: Midnight / Electric Teal / Violet */
+:root{
+ --navy:#101226;--navy2:#1b1d3a;--blue:#7667ff;--cyan:#5ff2d0;
+ --ink:#17182b;--muted:#70738c;--paper:#f7f7fc;--white:#fff;--line:#e6e6f0;
+}
+header{background:rgba(16,18,38,.94);border-bottom:1px solid #8b82ff33}
+.hero{background:
+ radial-gradient(ellipse at 82% 18%,#7667ff66 0,transparent 30%),
+ radial-gradient(ellipse at 15% 85%,#5ff2d044 0,transparent 32%),
+ linear-gradient(125deg,#101226,#1a1c3c 62%,#292052)}
+.hero:before{content:"";position:absolute;width:340px;height:340px;border:1px solid #ffffff16;border-radius:50%;right:-110px;top:120px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05;pointer-events:none}
+.hero{position:relative}
+.hero h1 span{background:linear-gradient(90deg,#5ff2d0,#a99fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow,.kicker{color:#5b52d9}
+.hero .eyebrow{color:#5ff2d0}
+.btn-primary{background:linear-gradient(110deg,#5ff2d0,#9b91ff);color:#11142b}
+.btn-outline{border-color:#a7a1ff88}
+.profile-card{background:linear-gradient(145deg,#ffffff16,#ffffff08);border-color:#9c91ff55;backdrop-filter:blur(12px)}
+.avatar{background:linear-gradient(135deg,#5ff2d0,#7667ff);color:#101226}
+.skill-card .icon{background:#eeedff;color:#6558e8}
+.tag{background:#f0efff;color:#4f48a7;border-color:#e1defe}
+.project-type{color:#6558e8}
+.project-link{color:#5549d7;border-color:#dedbff;background:#f8f7ff}
+.project-link:hover{background:#eeedff}
+.contact{background:radial-gradient(circle at 85% 15%,#7667ff55,transparent 30%),linear-gradient(125deg,#101226,#24204c)}
+.contact .kicker{color:#5ff2d0!important}
+.pulse-dot{background:#5ff2d0;box-shadow:0 0 0 0 #5ff2d088}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #5ff2d000}100%{box-shadow:0 0 0 0 #5ff2d000}}
+/* Extra motion: reveal, glowing borders, gentle ambient drift */
+.project{position:relative;overflow:hidden}
+.project:before{content:"";position:absolute;inset:0 100% 0 0;background:linear-gradient(110deg,#7667ff12,#5ff2d014);transition:inset .35s ease;pointer-events:none}
+.project:hover:before{inset:0}
+.project:hover{border-color:#b9b2ff;box-shadow:0 20px 45px #4a3ca51c}
+.skill-card{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.skill-card:hover{transform:translateY(-6px);box-shadow:0 16px 32px #4a3ca514;border-color:#c9c3ff}
+.profile-photo{box-shadow:0 12px 35px #0003}
+@media(prefers-reduced-motion:reduce){.profile-card{animation:none}}
+
+
+.certificates{background:#fff}
+.certificate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.certificate-card{display:flex;gap:15px;padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#fff,#faf9ff);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.certificate-card:hover{transform:translateY(-7px);box-shadow:0 18px 40px #4a3ca51c;border-color:#b9b2ff}
+.certificate-icon{flex:0 0 44px;width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#5ff2d0,#9b91ff);color:#101226;font-weight:900;display:grid;place-items:center}
+.certificate-body h3{font-size:1.08rem;line-height:1.35;color:var(--navy);margin:8px 0}
+.certificate-body p{font-size:.9rem;color:var(--muted);margin:0 0 14px}
+.certificate-link{display:inline-flex;padding:8px 12px;border-radius:8px;background:#f0efff;color:#5549d7;font-size:.85rem;font-weight:800;border:1px solid #dedbff}
+.certificate-link:hover{background:#e6e3ff}
+@media(max-width:900px){.certificate-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.certificate-grid{grid-template-columns:1fr}.certificate-card{padding:18px}}
+
+
+/* Alternate palette: Warm Ivory / Forest Green / Burnt Amber */
+:root{
+  --navy:#173B32;
+  --navy2:#245447;
+  --blue:#246B57;
+  --cyan:#E5A34B;
+  --ink:#1E2B27;
+  --muted:#68766F;
+  --paper:#F7F5EF;
+  --white:#FFFFFF;
+  --line:#E5E2D8;
+}
+body{background:#F7F5EF;color:#1E2B27}
+header{background:rgba(23,59,50,.96);border-bottom:1px solid #ffffff22}
+.hero{
+ background:
+  radial-gradient(ellipse at 82% 18%,#E5A34B55 0,transparent 31%),
+  radial-gradient(ellipse at 12% 85%,#6FA58A44 0,transparent 33%),
+  linear-gradient(125deg,#173B32,#245447 62%,#183D35);
+}
+.hero:before{border-color:#ffffff18;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}
+.hero h1 span{
+ background:linear-gradient(90deg,#F0C078,#F7E6C6);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .eyebrow{color:#F0C078}
+.kicker,.eyebrow{color:#246B57}
+.btn-primary{background:linear-gradient(110deg,#E5A34B,#F0C078);color:#173B32}
+.btn-outline{border-color:#ffffff70;color:#fff}
+.profile-card{background:linear-gradient(145deg,#ffffff1c,#ffffff09);border-color:#e5a34b66}
+.profile-photo{box-shadow:0 12px 35px #0d2c2340}
+.skill-card .icon{background:#E7F0E9;color:#246B57}
+.tag{background:#EAF1EB;color:#245447;border-color:#D5E4D8}
+.project-type{color:#246B57}
+.project-link,.certificate-link{
+ color:#205A49;border-color:#D5E4D8;background:#EDF3ED;
+}
+.project-link:hover,.certificate-link:hover{background:#DDEBE0}
+.project:hover{border-color:#A8C6B0;box-shadow:0 20px 45px #173b321c}
+.project:before{background:linear-gradient(110deg,#246b5710,#e5a34b16)}
+.skill-card:hover{border-color:#A8C6B0;box-shadow:0 16px 32px #173b3214}
+.certificate-card{background:linear-gradient(145deg,#fff,#F5F7F1)}
+.certificate-card:hover{border-color:#A8C6B0;box-shadow:0 18px 40px #173b321a}
+.certificate-icon{background:linear-gradient(135deg,#E5A34B,#F3D5A5);color:#173B32}
+.contact{
+ background:radial-gradient(circle at 85% 15%,#E5A34B44,transparent 30%),
+ linear-gradient(125deg,#173B32,#245447);
+}
+.contact .kicker{color:#F0C078!important}
+.pulse-dot{background:#E5A34B;box-shadow:0 0 0 0 #e5a34b88}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #e5a34b00}100%{box-shadow:0 0 0 0 #e5a34b00}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">DEVJEET<span>.</span></a>
+<button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#experience">Experience</a><a class="nav-cta" href="#contact">Let's Talk</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow"><span class="pulse-dot"></span>Available for freelance projects</div><div style="color:#d5e4f4;font-size:.9rem;margin-top:7px">Data Analyst · BI · AI/ML</div><h1>Hi, I'm <span>Devjeet</span><br>Mahto.</h1>
+<p>I turn raw data into clear insights, interactive dashboards, and practical solutions. I work with Python, SQL, Power BI, Excel, and emerging AI technologies.</p>
+<div class="actions"><a class="btn btn-primary" href="#projects">Explore My Work ↗</a><a class="btn btn-outline" href="Devjeet_Mahto_Resume.pdf" download>Download Resume ↓</a></div></div>
+<div class="profile-card"><img class="profile-photo" src="assets/devjeet-profile.png" alt="Professional profile photo of Devjeet Mahto"><h3>Devjeet Mahto</h3><p>Data Analyst | Python | SQL | Power BI | Machine Learning</p><div class="statrow"><div class="stat"><b>6+</b><small>Featured projects</small></div><div class="stat"><b>850+</b><small>Job posts analyzed</small></div></div></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">A little about me</div><h2>Curious about data.<br>Focused on impact.</h2></div>
+<div class="about-grid"><div class="about-copy"><p>I'm an aspiring Data Analyst with hands-on experience in data cleaning, analysis, visualization, and dashboard development through training, internships, and projects. I enjoy finding patterns in data and communicating results in a way that supports better decisions.</p><p>My interests span business intelligence, machine learning, and generative AI. I'm always learning and looking for opportunities to solve meaningful, data-driven problems.</p></div>
+<div class="info-box"><h3>Quick Details</h3><div class="info-line"><strong>Location</strong><span>Lucknow, Uttar Pradesh, India</span></div><div class="info-line"><strong>Education</strong><span>B.Tech, Computer Science</span></div><div class="info-line"><strong>Graduation</strong><span>2026</span></div><div class="info-line"><strong>Focus</strong><span>Analytics & Business Intelligence</span></div></div></div></div></section>
+<section class="skills" id="skills"><div class="wrap"><div class="section-head"><div class="kicker">What I work with</div><h2>Skills & Toolkit</h2><p>A mix of analytics, programming, visualization, and AI tools to take projects from raw data to useful outcomes.</p></div>
+<div class="skill-grid">
+<div class="skill-card"><div class="icon">Py</div><h3>Programming</h3><p>Writing scripts, querying data, and building simple web interfaces.</p><div class="taglist"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
+<div class="skill-card"><div class="icon">BI</div><h3>BI & Visualization</h3><p>Interactive reporting and business-focused dashboards.</p><div class="taglist"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Excel</span><span class="tag">KPI Reporting</span><span class="tag">Pivot Tables</span></div></div>
+<div class="skill-card"><div class="icon">∑</div><h3>Data Analysis</h3><p>Preparing, exploring, and interpreting datasets.</p><div class="taglist"><span class="tag">EDA</span><span class="tag">Data Cleaning</span><span class="tag">Data Wrangling</span><span class="tag">Statistics</span></div></div>
+<div class="skill-card"><div class="icon">ML</div><h3>Python Libraries</h3><p>Analysis, visualization, and introductory predictive modeling.</p><div class="taglist"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Scikit-learn</span></div></div>
+<div class="skill-card"><div class="icon">AI</div><h3>AI & Machine Learning</h3><p>Foundational ML workflows and LLM-based applications.</p><div class="taglist"><span class="tag">Regression</span><span class="tag">Classification</span><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Prompt Engineering</span></div></div>
+<div class="skill-card"><div class="icon">⌘</div><h3>Tools & Platforms</h3><p>Working environments and collaboration tools.</p><div class="taglist"><span class="tag">MySQL</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Jupyter</span><span class="tag">VS Code</span><span class="tag">Google Sheets</span></div></div>
+</div></div></section>
+<section class="projects" id="projects"><div class="wrap"><div class="section-head"><div class="kicker">Selected work</div><h2>Projects that turn data into decisions</h2><p>A selection of analytics, dashboard, and AI projects from my resume.</p></div>
+<div class="project-grid">
+<article class="project"><div class="project-top"><span class="project-type">Python · Power BI</span><span>01</span></div><h3>LinkedIn Job Market Analyzer</h3><p>Analyzed 850+ job postings across 24.5K companies. Built an interactive dashboard with skill, company, and location filters, hiring trends, and geo-visualizations.</p><div class="taglist"><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Data Scraping</span></div><div class="project-actions"><a class="project-link" href="https://github.com/Devjeet-mahto/linkedin-job-market-analysis-dashboard" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></article>
+<article class="project"><div class="project-top"><span class="project-type">Generative AI</span><span>02</span></div><h3>MoodBot — Mood-Based AI Chatbot</h3><p>Built an interactive chatbot using LangChain and Mistral AI that adapts its persona and tone to a user-selected mood, with a custom Streamlit interface.</p><div class="taglist"><span class="tag">LangChain</span><span class="tag">Mistral AI</span><span class="tag">Streamlit</span></div><div class="project-actions"><a class="project-link" href="https://github.com/Devjeet-mahto/moodbot" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></article>
+<article class="project"><div class="project-top"><span class="project-type">Power BI · DAX</span><span>03</span></div><h3>Delhi Metro Ridership & Revenue Analytics</h3><p>Created an interactive dashboard exploring ridership, revenue, ticket types, monthly and yearly trends, day-of-week patterns, and route-level insights.</p><div class="taglist"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span></div><div class="project-actions"><a class="project-link" href="https://github.com/Devjeet-mahto/Delhi-Metro-Ridership-Revenue-Analytics-Dashboard" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></article>
+<article class="project"><div class="project-top"><span class="project-type">Python · EDA</span><span>04</span></div><h3>Restaurant Business Insights</h3><p>Explored 5,000+ Zomato records to study table booking, online delivery, and customer ratings; developed visualizations and business recommendations.</p><div class="taglist"><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div><div class="project-actions"><a class="project-link" href="https://github.com/Devjeet-mahto/Zomato_Restaurant_Dashboard" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></article>
+<article class="project"><div class="project-top"><span class="project-type">Power BI · Excel</span><span>05</span></div><h3>Heart & Stroke Prediction</h3><p>Built a machine-learning project to estimate stroke risk using patient health indicators such as age, hypertension, heart disease, glucose level, BMI, and smoking status.</p><div class="taglist"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Scikit-learn</span></div><div class="project-actions"><a class="project-link" href="https://github.com/Devjeet-mahto/Heart_Stroke_Prediction" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></article>
+<article class="project"><div class="project-top"><span class="project-type">Power BI · HR Analytics</span><span>06</span></div><h3>HR Analytics Dashboard</h3><p>Analyzed the IBM HR Attrition dataset (1,470 employees), tracking a 16.12% attrition rate with DAX measures and department-level slicers.</p><div class="taglist"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">HR Analytics</span></div><div class="project-actions"><a class="project-link" href="https://github.com/Devjeet-mahto/data-analytics-projects" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></article>
+</div></div></section>
+
+<section class="certificates" id="certificates"><div class="wrap">
+<div class="section-head"><div class="kicker">Credentials & learning</div><h2>Certificates</h2>
+<p>Professional learning experiences and certifications that support my work in data analytics, data science, and artificial intelligence.</p></div>
+<div class="certificate-grid">
+<article class="certificate-card"><div class="certificate-icon">D</div><div class="certificate-body">
+<div class="project-type">Job Simulation · 2024</div><h3>Deloitte — Data Analytics Job Simulation</h3>
+<p>Completed a practical job simulation focused on data analytics, interpreting business data, and communicating insights in a professional consulting-style workflow.</p>
+<a class="certificate-link" href="https://drive.google.com/file/d/1t9R43yOjgBEylmxW9fGMiJfwf2dYsLvq/view" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div></article>
+<article class="certificate-card"><div class="certificate-icon">C</div><div class="certificate-body">
+<div class="project-type">Internship · Data Science</div><h3>Cognifyz Technologies — Data Science Intern</h3>
+<p>Completed a Data Science internship, gaining practical exposure to data analysis, working with datasets, and applying data science techniques to assigned tasks.</p>
+<a class="certificate-link" href="https://drive.google.com/file/d/1IfsKAW0aah9HgwWK9ddfLsNCZDJlbgmy/view" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div></article>
+<article class="certificate-card"><div class="certificate-icon">AI</div><div class="certificate-body">
+<div class="project-type">Workshop · Artificial Intelligence</div><h3>TRYST'26 — IIT Delhi | Artificial Intelligence Workshop</h3>
+<p>Participated in an Artificial Intelligence workshop at TRYST'26, IIT Delhi, strengthening exposure to AI concepts and emerging applications.</p>
+<a class="certificate-link" href="https://drive.google.com/file/d/1x7fg1iTtIAU8-k3-aDZiGE7B9AbMSmOQ/view" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div></article>
+</div></div></section>
+
+<section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">My journey</div><h2>Experience & Education</h2></div>
+<div class="experience-grid"><div class="panel"><h3>Python with Data Science Trainee</h3><div class="sub">Softpro India</div><ul><li>Analyzed and cleaned datasets using Python and Pandas.</li><li>Created visualizations and reports to generate actionable insights.</li><li>Applied machine learning techniques to real-world datasets and projects.</li></ul></div>
+<div class="panel"><h3>B.Tech — Computer Science & Engineering</h3><div class="sub">Lucknow Institute of Technology · 2022–2026</div><p>CGPA: 7.56 / 10.0</p><h3 style="margin-top:20px">Certifications</h3><ul><li>Data Analytics Job Simulation — Deloitte via Forage (2024)</li><li>Data Science Internship — Cognifyz Technologies</li><li>Artificial Intelligence Workshop — TRYST'26, IIT Delhi</li></ul></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="kicker" style="color:var(--cyan)">Have a project in mind?</div><h2>Let's work together.</h2><p>I'm open to opportunities, freelance projects, and conversations about data analytics and business intelligence.</p></div>
+<div class="contact-grid"><div><a class="btn btn-primary" href="mailto:devashu02@gmail.com">Email Me ↗</a><p class="contact-note">Tell me about your project, goals, and the data challenge you're trying to solve.</p></div><div class="contact-card"><p><strong>Email</strong><br><a href="mailto:devashu02@gmail.com">devashu02@gmail.com</a></p><p><strong>Phone / WhatsApp</strong><br><a href="https://wa.me/916392379079" target="_blank" rel="noopener">+91 6392379079</a></p><p><strong>Location</strong><br>Lucknow, Uttar Pradesh, India</p><p class="contact-note">Add your LinkedIn and GitHub profile URLs before publishing to make those profiles clickable.</p></div></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Devjeet Mahto. All rights reserved.</span><span>Designed for data-driven opportunities.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const revealTargets=document.querySelectorAll('section:not(.hero) .section-head, .skill-card, .project, .panel, .info-box, .contact-card');
+revealTargets.forEach(el=>el.classList.add('reveal'));
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
+ }),{threshold:.12});
+ revealTargets.forEach(el=>observer.observe(el));
+}else{revealTargets.forEach(el=>el.classList.add('visible'));}
+</script>
+</body></html>
